@@ -24,9 +24,15 @@ The two paths on an asymmetric double well, both starting from the prior —
 QES quenching a level to depth beside tempered SMC annealing $`\beta`$, with
 each method's density and score:
 
-![QES against tempered SMC on the double well](examples/figures/qes_smc.gif)
+![QES against tempered SMC on the double well](https://raw.githubusercontent.com/yallup/quenched_sampling/main/examples/figures/qes_smc.gif)
 
 ## Install and run
+
+```bash
+pip install qes
+```
+
+For development (including examples and tests):
 
 ```bash
 uv sync --extra dev
@@ -48,7 +54,7 @@ qes/kernel.py    the inner MCMC kernels and the score metric
 qes/adapt.py     step and metric adaptation
 qes/qes.py       anchor, level loop, evidence estimator
 qes/tempered.py  tempered SMC, matched in everything but the path
-examples/        spike-slab, Gaussian, double well
+examples/        spike-slab, Gaussian, funnel, double well
 ```
 
 Built on [blackjax](https://github.com/blackjax-devs/blackjax): the inner
@@ -74,6 +80,6 @@ controller.
 
 ---
 
-© 2026 David Yallup. Released under the [Apache 2.0 license](LICENSE).
+© 2026 David Yallup. Released under the [Apache 2.0 license](https://github.com/yallup/quenched_sampling/blob/main/LICENSE).
 
 This work was supported by a Google Research Grant

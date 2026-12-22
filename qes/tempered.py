@@ -65,6 +65,7 @@ class TemperedResult(NamedTuple):
     degenerate: bool
 
 
+@partial(jax.jit, static_argnums=(2,))
 def next_beta(U: Array, beta: Array, target_ess: float) -> Array:
     """Next inverse temperature whose increment retains target_ess."""
     delta = ess_solver(
