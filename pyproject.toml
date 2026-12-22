@@ -1,6 +1,6 @@
 [project]
 name = "qes"
-version = "0.1.0"
+dynamic = ["version"]
 description = "Quenched ensemble sampling"
 authors = [{ name = "David Yallup" }]
 license = "Apache-2.0"
@@ -45,8 +45,11 @@ plot = ["matplotlib", "tueplots", "scipy"]
 tpu = ["jax[tpu]>=0.11"]
 
 [build-system]
-requires = ["hatchling"]
+requires = ["hatchling", "hatch-vcs"]
 build-backend = "hatchling.build"
+
+[tool.hatch.version]
+source = "vcs"
 
 [tool.hatch.build.targets.wheel]
 packages = ["qes"]
